@@ -1,6 +1,6 @@
 # foxapis-funding-alerts-nextjs
 
-A small Next.js page that lists new private raises (SEC Form D filings) from the last 7 days, using the [FoxAPIs](https://foxapis.com) API. Each row links the SEC filing it comes from.
+A small Next.js page that lists new private raises (SEC Form D filings) from the last 7 days, using the [FoxAPIs](https://foxapis.com?ref=starter-nextjs-funding) API. Each row links the SEC filing it comes from.
 
 ## What it looks like
 
@@ -25,7 +25,7 @@ cp .env.example .env.local     # then put your key in FOXAPIS_KEY
 npm run dev
 ```
 
-A key starts with `fxp_`. Create one, no card, at <https://foxapis.com/trial>. The key is read on the server only (`lib/foxapis.js`) and never reaches the browser. Never commit `.env.local`.
+A key starts with `fxp_`. Create one, no card, at <https://foxapis.com/trial?ref=starter-nextjs-funding>. The key is read on the server only (`lib/foxapis.js`) and never reaches the browser. Never commit `.env.local`.
 
 ## Deploy
 
@@ -37,10 +37,10 @@ Vercel asks for `FOXAPIS_KEY` when you deploy.
 
 - `lib/foxapis.js` calls `GET https://api.foxapis.com/v1/raises/form-d/list` with the key as a bearer token.
 - `app/page.js` renders the rows. The page is rebuilt at most once an hour (`revalidate = 3600`), so a busy page does not spend credits on every visit.
-- Calls are charged in credits (what a call costs: <https://foxapis.com/pricing>); a call that returns nothing is not charged.
+- Calls are charged in credits (what a call costs: <https://foxapis.com/pricing?ref=starter-nextjs-funding>); a call that returns nothing is not charged.
 
-Change the window or the number of rows in `app/page.js`. The other filters (state, industry, amount) are in the [API reference](https://foxapis.com/api/).
+Change the window or the number of rows in `app/page.js`. The other filters (state, industry, amount) are in the [API reference](https://foxapis.com/api/?ref=starter-nextjs-funding).
 
 ## License
 
-MIT. Data from [FoxAPIs](https://foxapis.com); this project is not affiliated with the SEC.
+MIT. Data from [FoxAPIs](https://foxapis.com?ref=starter-nextjs-funding); this project is not affiliated with the SEC.
