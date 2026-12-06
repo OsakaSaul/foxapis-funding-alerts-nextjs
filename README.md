@@ -44,3 +44,7 @@ Change the window or the number of rows in `app/page.js`. The other filters (sta
 ## License
 
 MIT. Data from [FoxAPIs](https://foxapis.com?ref=starter-nextjs-funding); this project is not affiliated with the SEC.
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
